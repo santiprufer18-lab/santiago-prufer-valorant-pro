@@ -1,0 +1,391 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Santiago "Prüfer" | Valorant Radiant Pro Player</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;600;700&family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Effects -->
+  <div class="valorant-grid"></div>
+  <div class="radiant-glow"></div>
+
+  <!-- Header / Navigation -->
+  <header class="val-header">
+    <div class="val-container nav-flex">
+      <div class="val-logo">
+        <span class="val-v">V</span>
+        <div class="logo-titles">
+          <span class="player-tag">SANTIAGO "PRÜFER"</span>
+          <span class="region-badge">LATAM / NA // RADIANT #18</span>
+        </div>
+      </div>
+
+      <nav class="val-nav" id="valNav">
+        <a href="#overview">OVERVIEW</a>
+        <a href="#agents">MAIN AGENTS</a>
+        <a href="#settings">SETTINGS & GEAR</a>
+        <a href="#matches">RECENT MATCHES</a>
+        <a href="#contact" class="btn-scrim">CONTACT / SCRIMS</a>
+      </nav>
+
+      <button class="mobile-toggle" id="valMenuToggle" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-val" id="overview">
+    <div class="val-container hero-grid">
+      <div class="player-info">
+        <div class="hero-tag">
+          <span class="live-dot"></span> PRO ESPORTS PROFILE // LFT / ACTIVE
+        </div>
+
+        <h1 class="player-name">
+          SANTIAGO <span class="accent-text">"PRÜFER"</span>
+        </h1>
+        <div class="riot-id-box">
+          <span class="riot-id">Riot ID: <strong>Santiago#RAD1</strong></span>
+          <button class="copy-id-btn" onclick="copyToClipboard('Santiago#RAD1', 'Riot ID copiado')">
+            <i class="fa-regular fa-copy"></i> Copiar
+          </button>
+        </div>
+
+        <p class="player-bio">
+          Jugador competitivo de alto rendimiento en <strong>VALORANT</strong> con rango <strong>RADIANT</strong>. Especializado en rol de <strong>Duelista Primario / IGL (In-Game Leader)</strong>, con alta tasa de primeros asesinatos (First Bloods), clutch playmaking y dominio de macro-juego.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#settings" class="val-btn primary-val">
+            <span>VER CONFIGURACIÓN & CROSSHAIR</span>
+            <i class="fa-solid fa-crosshairs"></i>
+          </a>
+          <a href="https://github.com/santiprufer18-lab" target="_blank" class="val-btn secondary-val">
+            <span>GITHUB / TRACKER</span>
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Radiant Rank Card -->
+      <div class="rank-showcase">
+        <div class="rank-card glass-val">
+          <div class="rank-badge-wrapper">
+            <div class="radiant-emblem">
+              <i class="fa-solid fa-gem radiant-icon"></i>
+            </div>
+            <div class="rank-title">RADIANT</div>
+            <div class="rank-rr">785 RR // TOP 0.01%</div>
+          </div>
+
+          <div class="stats-mini-grid">
+            <div class="stat-box">
+              <span class="stat-val">1.64</span>
+              <span class="stat-lbl">K/D RATIO</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-val">74.2%</span>
+              <span class="stat-lbl">WIN RATE</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-val">37.8%</span>
+              <span class="stat-lbl">HEADSHOT %</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-val">288</span>
+              <span class="stat-lbl">AVG DAMAGE / RND</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Agent Mastery -->
+  <section class="section-val" id="agents">
+    <div class="val-container">
+      <div class="val-title-block">
+        <span class="sub-title">// AGENT POOL</span>
+        <h2 class="main-title">AGENTES PRINCIPALES</h2>
+      </div>
+
+      <div class="agents-grid">
+        <!-- Agent 1: Jett -->
+        <div class="agent-card glass-val">
+          <div class="agent-header jett-theme">
+            <div class="agent-role"><i class="fa-solid fa-wind"></i> DUELISTA</div>
+            <h3 class="agent-name">JETT</h3>
+          </div>
+          <div class="agent-body">
+            <p class="agent-desc">Entrada agresiva a sitios, movilidad de alto impacto y precisión quirúrgica con Operator / Blade Storm.</p>
+            <div class="agent-stats">
+              <div class="bar-stat">
+                <div class="bar-label"><span>Win Rate</span><strong>78%</strong></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 78%"></div></div>
+              </div>
+              <div class="bar-stat">
+                <div class="bar-label"><span>K/D</span><strong>1.72</strong></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 86%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agent 2: Reyna -->
+        <div class="agent-card glass-val">
+          <div class="agent-header reyna-theme">
+            <div class="agent-role"><i class="fa-solid fa-skull"></i> DUELISTA</div>
+            <h3 class="agent-name">REYNA</h3>
+          </div>
+          <div class="agent-body">
+            <p class="agent-desc">Capacidad pura de snowball, duelos 1v1 y clutch rounds mediante Leer y Dismiss en escenarios críticos.</p>
+            <div class="agent-stats">
+              <div class="bar-stat">
+                <div class="bar-label"><span>Win Rate</span><strong>73%</strong></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 73%"></div></div>
+              </div>
+              <div class="bar-stat">
+                <div class="bar-label"><span>K/D</span><strong>1.68</strong></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 84%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agent 3: Sova -->
+        <div class="agent-card glass-val">
+          <div class="agent-header sova-theme">
+            <div class="agent-role"><i class="fa-solid fa-bullseye"></i> INICIADOR</div>
+            <h3 class="agent-name">SOVA</h3>
+          </div>
+          <div class="agent-body">
+            <p class="agent-desc">Información en tiempo real, line-ups de reconocimiento avanzados y denegación de defuse con Shock Darts.</p>
+            <div class="agent-stats">
+              <div class="bar-stat">
+                <div class="bar-label"><span>Win Rate</span><strong>71%</strong></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 71%"></div></div>
+              </div>
+              <div class="bar-stat">
+                <div class="bar-label"><span>K/D</span><strong>1.45</strong></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 72%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agent 4: Omen -->
+        <div class="agent-card glass-val">
+          <div class="agent-header omen-theme">
+            <div class="agent-role"><i class="fa-solid fa-cloud"></i> CONTROLADOR</div>
+            <h3 class="agent-name">OMEN</h3>
+          </div>
+          <div class="agent-body">
+            <p class="agent-desc">Control de mapa constante, smokes unidireccionales ofensivas y rotaciones sigilosas mediante teleportación.</p>
+            <div class="agent-stats">
+              <div class="bar-stat">
+                <div class="bar-label"><span>Win Rate</span><strong>75%</strong></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 75%"></div></div>
+              </div>
+              <div class="bar-stat">
+                <div class="bar-label"><span>K/D</span><strong>1.52</strong></div>
+                <div class="progress-track"><div class="progress-fill" style="width: 76%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Settings & Gear -->
+  <section class="section-val dark-bg" id="settings">
+    <div class="val-container">
+      <div class="val-title-block">
+        <span class="sub-title">// PRO CONFIG</span>
+        <h2 class="main-title">SETTINGS & SETUP DE HARDWARE</h2>
+      </div>
+
+      <div class="settings-grid">
+        <!-- Mouse Settings -->
+        <div class="setting-card glass-val">
+          <div class="set-icon"><i class="fa-solid fa-computer-mouse"></i></div>
+          <h3>MOUSE & SENSIBILIDAD</h3>
+          <ul class="spec-list">
+            <li><span>DPI:</span> <strong>800</strong></li>
+            <li><span>Sensibilidad en juego:</span> <strong>0.32</strong></li>
+            <li><span>eDPI:</span> <strong>256</strong></li>
+            <li><span>Sensibilidad Scoped:</span> <strong>0.95</strong></li>
+            <li><span>Polling Rate:</span> <strong>1000 Hz / 4000 Hz</strong></li>
+            <li><span>Raw Input Buffer:</span> <strong>On</strong></li>
+          </ul>
+        </div>
+
+        <!-- Crosshair Settings -->
+        <div class="setting-card glass-val">
+          <div class="set-icon"><i class="fa-solid fa-crosshairs"></i></div>
+          <h3>MIRA / CROSSHAIR CODE</h3>
+          <div class="crosshair-preview">
+            <div class="ch-box">
+              <div class="ch-center"></div>
+              <div class="ch-line-top"></div>
+              <div class="ch-line-bottom"></div>
+              <div class="ch-line-left"></div>
+              <div class="ch-line-right"></div>
+            </div>
+            <span class="ch-name">Cyan Pro Dot (1-4-2-2)</span>
+          </div>
+          <div class="code-box">
+            <input type="text" readonly value="0;P;c;5;o;1;d;1;z;3;f;0;0t;1;0l;3;0o;2;0a;1;0f;0;1b;0" id="crosshairInput">
+            <button class="copy-btn" onclick="copyCrosshair()">
+              <i class="fa-regular fa-copy"></i> Copiar Código
+            </button>
+          </div>
+        </div>
+
+        <!-- Hardware Specs -->
+        <div class="setting-card glass-val">
+          <div class="set-icon"><i class="fa-solid fa-microchip"></i></div>
+          <h3>HARDWARE & PERIFÉRICOS</h3>
+          <ul class="spec-list">
+            <li><span>Monitor:</span> <strong>240Hz Fast IPS 1ms</strong></li>
+            <li><span>Mouse:</span> <strong>Superlight Wireless Pro</strong></li>
+            <li><span>Teclado:</span> <strong>Custom Mechanical Rapid Trigger</strong></li>
+            <li><span>Mousepad:</span> <strong>Artisan FX Zero Soft</strong></li>
+            <li><span>Auriculares:</span> <strong>IEMs Pro Gaming Audio</strong></li>
+            <li><span>Resolución:</span> <strong>1920x1080 (16:9)</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Match Highlights -->
+  <section class="section-val" id="matches">
+    <div class="val-container">
+      <div class="val-title-block">
+        <span class="sub-title">// MATCH HISTORY</span>
+        <h2 class="main-title">HISTORIAL COMPETITIVO RECIENTE</h2>
+      </div>
+
+      <div class="matches-list">
+        <!-- Match 1 -->
+        <div class="match-item win glass-val">
+          <div class="match-badge win-badge">VICTORIA</div>
+          <div class="match-map">
+            <span class="map-title">ASCENT</span>
+            <span class="match-mode">Competitivo Radiant</span>
+          </div>
+          <div class="match-score">13 - 7</div>
+          <div class="match-agent-played">
+            <span class="agent-tag">JETT</span>
+          </div>
+          <div class="match-kda">
+            <strong>28 / 11 / 4</strong>
+            <small>320 ACS // MVP</small>
+          </div>
+          <div class="match-rr-gain">+24 RR</div>
+        </div>
+
+        <!-- Match 2 -->
+        <div class="match-item win glass-val">
+          <div class="match-badge win-badge">VICTORIA</div>
+          <div class="match-map">
+            <span class="map-title">BIND</span>
+            <span class="match-mode">Competitivo Radiant</span>
+          </div>
+          <div class="match-score">13 - 9</div>
+          <div class="match-agent-played">
+            <span class="agent-tag">REYNA</span>
+          </div>
+          <div class="match-kda">
+            <strong>25 / 12 / 6</strong>
+            <small>295 ACS // Match MVP</small>
+          </div>
+          <div class="match-rr-gain">+22 RR</div>
+        </div>
+
+        <!-- Match 3 -->
+        <div class="match-item win glass-val">
+          <div class="match-badge win-badge">VICTORIA</div>
+          <div class="match-map">
+            <span class="map-title">HAVEN</span>
+            <span class="match-mode">Competitivo Radiant</span>
+          </div>
+          <div class="match-score">13 - 5</div>
+          <div class="match-agent-played">
+            <span class="agent-tag">SOVA</span>
+          </div>
+          <div class="match-kda">
+            <strong>19 / 8 / 14</strong>
+            <small>260 ACS</small>
+          </div>
+          <div class="match-rr-gain">+21 RR</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Scrims -->
+  <section class="section-val dark-bg" id="contact">
+    <div class="val-container">
+      <div class="val-title-block">
+        <span class="sub-title">// RECRUITMENT & BUSINESS</span>
+        <h2 class="main-title">CONTACTO / SCRIMS / EQUIPOS</h2>
+      </div>
+
+      <div class="scrim-box glass-val">
+        <div class="scrim-text">
+          <h3>¿Buscas duelista o IGL para torneos, scrims o equipo profesional?</h3>
+          <p>
+            Disponible para pruebas de equipo (trials), torneos oficiales de VCT / Tier 2-3, y creación de contenido competitivo.
+          </p>
+          <div class="social-tags">
+            <a href="https://github.com/santiprufer18-lab" target="_blank" class="social-pill"><i class="fa-brands fa-github"></i> santiprufer18-lab</a>
+            <a href="mailto:santiago.prufer@example.com" class="social-pill"><i class="fa-solid fa-envelope"></i> santiago.prufer@example.com</a>
+            <span class="social-pill"><i class="fa-brands fa-discord"></i> Prüfer#0001</span>
+          </div>
+        </div>
+
+        <form class="scrim-form" onsubmit="event.preventDefault(); handleScrimSubmit();">
+          <div class="input-wrap">
+            <input type="text" id="teamName" required placeholder="Nombre del Equipo / Organización">
+          </div>
+          <div class="input-wrap">
+            <input type="email" id="contactEmail" required placeholder="Correo o Discord de Contacto">
+          </div>
+          <div class="input-wrap">
+            <textarea id="scrimMessage" rows="3" required placeholder="Detalles de la propuesta o fecha de Scrim..."></textarea>
+          </div>
+          <button type="submit" class="val-btn primary-val w-full">
+            <span>ENVIAR SOLICITUD</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <div id="scrimFeedback" class="feedback-msg"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notification Toast -->
+  <div id="toast" class="val-toast">¡Texto copiado!</div>
+
+  <!-- Footer -->
+  <footer class="val-footer">
+    <div class="val-container footer-row">
+      <p>© 2026 Santiago "Prüfer". Todos los derechos reservados. Valorant es una marca de Riot Games.</p>
+      <div class="footer-back-top">
+        <a href="#overview"><i class="fa-solid fa-chevron-up"></i> VOLVER AL INICIO</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
